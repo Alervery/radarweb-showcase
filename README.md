@@ -8,7 +8,7 @@ Start with sector activity, follow a stock through the limit-up ladder, then com
 
 [![Featured sectors · Kurumi theme · December 11 close](images/00-market-workbench.png)](images/00-market-workbench.png)
 
-**Featured sectors** · Five days of sector activity appear on the left. The center shows market indicators and first-day limit-ups. The right tracks how the previous session’s streaks fared. The CSI 1000 panel combines daily candles, intraday prices and breadth.
+**Featured sectors** · The left panel tracks five days of sector activity. The center compares December 10 and 11 by consecutive limit-up count. The seven-axis radar on the right shows Kweichow Moutai (600519). The CSI 1000 panel combines daily candles, intraday prices and breadth. The ladder retains its indicator for pending cache entries.
 
 > Captured from RadarWeb using real market records and saved snapshots. The trading date is December 11, 2026 unless noted. Exchanges close at different times. The cross-market panel can use the latest close when minute data is unavailable.
 
