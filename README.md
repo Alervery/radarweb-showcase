@@ -2,57 +2,92 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-**A desktop-oriented workspace for tracking and reviewing the mainland China A-share market.**
+**An A-share market workspace** · 11 feature screenshots · December 2026
 
-RadarWeb is my main long-running personal software project. It is more than a single dashboard: it combines data adapters, a backend that prepares dated market views, and several linked research interfaces. This repository is a portfolio tour of the application, not a runnable distribution.
+Start with sector activity, follow a stock through the limit-up ladder, then compare its intraday and longer-term charts. Click any screenshot for the full image.
 
-[Featured sectors home](#featured-sectors-home) · [Kurumi startup](#kurumi-startup) · [AI assistant](#built-in-ai-assistant) · [Feature close-ups](#feature-close-ups) · [Technical design](#technical-design)
+[![Featured sectors · Kurumi theme · December 11 close](images/00-market-workbench.png)](images/00-market-workbench.png)
 
-These are captures of the RadarWeb interface. The market views use **synthetic sample data**, and the assistant shows a **scripted demo conversation**. The screenshots are not market records or evidence of trading performance.
+**Featured sectors** · Five days of sector activity appear on the left. The center shows market indicators and first-day limit-ups. The right tracks how the previous session’s streaks fared. The CSI 1000 panel combines daily candles, intraday prices and breadth.
 
-## Featured sectors home
+> Captured from RadarWeb using real market records and saved snapshots. The trading date is December 11, 2026 unless noted. Exchanges close at different times. The cross-market panel can use the latest close when minute data is unavailable.
 
-The main workbench puts sector heat and rankings on the left, market indicators and the current/prior-session limit-up ladders in the center, and a watchlist on the right. The small charts show how sectors and individual names moved within the sample session.
+## Feature gallery
 
-[![RadarWeb featured sectors home with sector rankings, a dual-session ladder, and a watchlist](images/00-market-workbench.png)](images/00-market-workbench.png)
+[Market rhythm](#market-rhythm) · [Capital flows](#capital-flows) · [Trading desks](#trading-desks) · [Market leaders](#market-leaders) · [Trend analysis](#trend-analysis) · [Factor explorer](#factor-explorer) · [Opening auction](#opening-auction) · [Stock search](#stock-search) · [Multi-timeframe charts](#multi-timeframe-charts) · [News radar](#news-radar)
 
-## Kurumi startup
+### Market rhythm
 
-“静观涨落” is the opening screen. This frame uses **Premarket Charting**, a Kurumi wallpaper from the app’s current rotation. The progress bar and ready-item count come from the running app as the demo workspace loads; this is a normal launch frame, not a stalled screen.
+Follow a column from the review notes down to sentiment, the number of stocks on consecutive limit-ups and the longest streak. The board covers 15 sessions from November 23 to December 11.
 
-[![Kurumi charting before the open, with RadarWeb's startup progress bar and ready-item count](images/05-startup.png)](images/05-startup.png)
+[![Market rhythm](images/02-node-rhythm.png)](images/02-node-rhythm.png)
 
-## Built-in AI assistant
+### Capital flows
 
-Open the assistant next to the workbench without leaving the page. This example shows a question about the current view and a completed, scripted review covering sector strength and the ladder. No private conversation or live model request was used.
+Sector flows at 09:42 on December 10. Red indicates net inflows and green indicates net outflows. Bubble area scales with the absolute net amount. The replay has 109 frames covering 45% of that session.
 
-[![Floating RadarWeb assistant with an example prompt and a completed synthetic market review](images/06-ai-assistant.png)](images/06-ai-assistant.png)
+[![Capital flows](images/03-capital-flow.png)](images/03-capital-flow.png)
 
-## Feature close-ups
+### Trading desks
 
-### Consecutive limit-up ladder
+The December 11 exchange disclosures show the five largest net purchases and sales side by side. Each row pairs the reason for disclosure with the price change.
 
-Compare the current and prior session side by side. Group stocks by consecutive limit-up count and use compact intraday charts for a quick comparison.
+[![Trading desks](images/07-seats.png)](images/07-seats.png)
 
-![Dual-session limit-up ladder with synthetic stock cards and miniature charts](images/01-market-ladder.png)
+### Market leaders
 
-### Market rhythm and cycle timeline
+Compare the two leading candidates, then read the full ranking below. This research view uses its own stock universe, so counts can differ from the home screen.
 
-Review dated changes in market breadth, consecutive limit-up activity, and market sentiment. The board aligns stock groups and cycle annotations with the same trading-day columns.
+[![Market leaders](images/08-leaders.png)](images/08-leaders.png)
 
-![Market rhythm board with a dated timeline and synthetic cycle annotations](images/02-node-rhythm.png)
+### Trend analysis
 
-### Sector capital flows
+The CSI 300, moving averages, A-share turnover and MACD share a time axis. This view shows price and volume. Insufficient breadth data precluded an overall risk score.
 
-See which sectors lead inflows and outflows, compare relative strength, and step through a dated sequence of sector snapshots.
+[![Trend analysis](images/09-trend.png)](images/09-trend.png)
 
-![Sector capital-flow overview with synthetic inflows and outflows](images/03-capital-flow.png)
+### Factor explorer
 
-### Stock search and charts
+Each row represents a Shenwan sector. Color shows the share of stocks closing above their 20-day moving average. The December 8 snapshot includes coverage and sample-bias notes.
 
-Find a stock and inspect its quote, daily candles, volume, and intraday chart without leaving the research workspace.
+[![Factor explorer](images/10-factors.png)](images/10-factors.png)
 
-![Stock research chart with synthetic daily candles and volume](images/04-stock-research.png)
+### Opening auction
+
+An excerpt from the December 11 opening auction screen compares opening gaps, auction value and volume relative to the previous session. The rightmost column identifies fields retrieved after 09:25.
+
+[![Opening auction](images/11-auction.png)](images/11-auction.png)
+
+### Stock search
+
+Searching for Kweichow Moutai (600519) and expanding its chart reveals the opening auction, intraday prices, volume and MACD.
+
+[![Stock search](images/04-stock-research.png)](images/04-stock-research.png)
+
+### Multi-timeframe charts
+
+Six panes compare the same stock across intraday, daily, weekly and three minute-based intervals, with volume and price distributions alongside the charts.
+
+[![Multi-timeframe charts](images/12-multichart.png)](images/12-multichart.png)
+
+### News radar
+
+The December 13 feed snapshot summarizes 120 items. The excerpt shows the source, timestamp and one highlighted headline.
+
+[![News radar](images/13-news.png)](images/13-news.png)
+
+## Startup and assistant
+
+Two interface examples follow. The Kurumi startup screen shows loading progress. The AI assistant uses a scripted conversation to demonstrate the floating panel. No private chats are shown.
+
+<details>
+<summary>Show the Kurumi startup screen and scripted AI demo</summary>
+
+[![Kurumi startup](images/05-startup.png)](images/05-startup.png)
+
+[![Scripted AI conversation](images/06-ai-assistant.png)](images/06-ai-assistant.png)
+
+</details>
 
 ## Technical design
 
@@ -67,4 +102,4 @@ The interface distinguishes a saved snapshot from live data. When a value is mis
 
 ## What is public
 
-This repository contains only this overview and the reviewed interface images. The original application source remains private. Third-party data and integrations have their own licensing, redistribution, and compliance considerations, so this showcase does not distribute market data, strategy implementation, or private deployment details.
+This portfolio contains screenshots and documentation. Source code, deployment settings and raw data files remain private. Stocks shown illustrate the interface. The screenshots provide neither investment advice nor a performance record.
