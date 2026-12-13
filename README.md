@@ -12,11 +12,11 @@ Start with sector activity, follow a stock through the limit-up ladder, then com
 
 > Captured from RadarWeb using real market records and saved snapshots. The trading date is December 11, 2026 unless noted. Exchanges close at different times. The cross-market panel can use the latest close when minute data is unavailable.
 
-## Kurumi startup · Rooftop stargazing
+## Kurumi startup · Market open
 
-The progress bar advances as the dashboard loads. At 67%, the labels below it show which data items are still pending.
+The progress bar advances as the dashboard loads. At 55%, the labels below it show which data items are still pending.
 
-[![Kurumi stargazing on a rooftop while RadarWeb loads at 67%](images/05-startup.png)](images/05-startup.png)
+[![Kurumi watching stock charts at the open while RadarWeb loads at 55%](images/05-startup.png)](images/05-startup.png)
 
 ## Feature gallery
 
