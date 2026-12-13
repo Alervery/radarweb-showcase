@@ -12,6 +12,12 @@ Start with sector activity, follow a stock through the limit-up ladder, then com
 
 > Captured from RadarWeb using real market records and saved snapshots. The trading date is December 11, 2026 unless noted. Exchanges close at different times. The cross-market panel can use the latest close when minute data is unavailable.
 
+## Kurumi startup · Rooftop stargazing
+
+The progress bar advances as the dashboard loads. At 67%, the labels below it show which data items are still pending.
+
+[![Kurumi stargazing on a rooftop while RadarWeb loads at 67%](images/05-startup.png)](images/05-startup.png)
+
 ## Feature gallery
 
 [Market rhythm](#market-rhythm) · [Capital flows](#capital-flows) · [Trading desks](#trading-desks) · [Market leaders](#market-leaders) · [Trend analysis](#trend-analysis) · [Factor explorer](#factor-explorer) · [Opening auction](#opening-auction) · [Stock search](#stock-search) · [Multi-timeframe charts](#multi-timeframe-charts) · [News radar](#news-radar)
@@ -76,14 +82,10 @@ The December 13 feed snapshot summarizes 120 items. The excerpt shows the source
 
 [![News radar](images/13-news.png)](images/13-news.png)
 
-## Startup and assistant
-
-Two interface examples follow. The Kurumi startup screen shows loading progress. The AI assistant uses a scripted conversation to demonstrate the floating panel. No private chats are shown.
+## Built-in AI assistant
 
 <details>
-<summary>Show the Kurumi startup screen and scripted AI demo</summary>
-
-[![Kurumi startup](images/05-startup.png)](images/05-startup.png)
+<summary>Show the assistant panel with a scripted conversation (no private chats)</summary>
 
 [![Scripted AI conversation](images/06-ai-assistant.png)](images/06-ai-assistant.png)
 
